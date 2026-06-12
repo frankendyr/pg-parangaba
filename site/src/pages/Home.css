@@ -1,0 +1,36 @@
+.home-main {
+  padding: 32px 24px 60px;
+}
+
+.welcome-section {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.welcome-title {
+  font-family: var(--font-heading);
+  font-size: 2.2rem;
+  color: var(--text-main);
+  margin-bottom: 12px;
+  letter-spacing: -1px;
+}
+
+.welcome-text {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  max-width: 90%;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.families-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (min-width: 768px) {
+  .families-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
