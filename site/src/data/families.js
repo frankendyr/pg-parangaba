@@ -17,7 +17,7 @@ export const families = [
         identity: 'Carismática, enérgica e de espírito jovem.'
       }
     ],
-    message: '"Kennedy e Julliana, não temam fluir na identidade de vocês neste tempo. Deus plantou em vocês uma semente para que frutos sejam gerados, a fim de edificar a noiva de Cristo. Avancem! Não tenham medo!"'
+    message: '"Kennedy e Julliana, não temam fluir na identidade de vocês neste tempo. Deus plantou em vocês uma semente para que frutos sejam gerados, a fim de edificar a noiva de Cristo. Não tenham medo! Avancem!"'
   },
   {
     id: 'ismael-dalliah',
@@ -37,7 +37,7 @@ export const families = [
         identity: 'Graciosa, cuidadosa e conectada à natureza.'
       }
     ],
-    message: '"Ismael e Dalliah, vocês são aqueles que agregam. Vocês juntam pessoas. O carisma e a entrega de vocês são suporte para a edificação dos filhos de Deus. Continuem a desenvolver um coração rendido para que esse propósito seja pleno sobre a vida de vocês!"'
+    message: '"Ismael e Dalliah, vocês são aqueles que agregam. Vocês juntam pessoas. O carisma e a entrega de vocês são suporte para a edificação dos filhos de Deus. Permitam que esse coração rendido seja cada vez mais desenvolvido, para que esse propósito seja pleno sobre a vida de vocês! Continuem!"'
   },
   {
     id: 'wladson-ilana',
@@ -57,7 +57,7 @@ export const families = [
         identity: 'Forte, bem enraizada, porto seguro para os outros.'
       }
     ],
-    message: '"Ilana e Wladson, vocês lembram palavras como obediência e rendição. A sujeição aos processos e o desejo de refletir a Glória de Deus são os guias de suas vidas. Permaneçam firmes sobre as palavras já liberadas sobre essa casa. Continuem sendo uma família disponível e suporte para a vida dos seus irmãos."'
+    message: '"Ilana e Wladson, vocês lembram palavras como obediência e rendição. A sujeição aos processos e o desejo de refletir a Glória de Deus são os guias de suas vidas. Permaneçam firmes sobre as palavras já liberadas sobre essa casa. Continuem sendo uma família disponível e suporte para a vida dos seus irmãos. Permanecam!"'
   },
   {
     id: 'anderson-elisandra',
@@ -77,7 +77,7 @@ export const families = [
         identity: 'Protetora, altamente confiável e prestativa.'
       }
     ],
-    message: '"Anderson e Elisandra, até aqui os ajudou o Senhor. O Pai tem sido cuidadoso em todos os momentos e Ele nunca os deixou sós. Este tem sido um tempo de crescimento, aprendizado e edificação. Tudo o que Deus está gerando em vocês servirá de alimento para todos os que se aproximarem de sua casa. Ele tem o controle sobre tudo, portanto, continuem crendo na Palavra já liberada sobre suas vidas."'
+    message: '"Anderson e Elisandra, até aqui os ajudou o Senhor. O Pai tem sido cuidadoso em todos os momentos e Ele nunca os deixou sós. Este tem sido um tempo de crescimento, aprendizado e edificação. Tudo o que Deus está gerando em vocês servirá de alimento para todos os que se aproximarem de sua casa. Ele tem o controle sobre tudo, portanto, continuem firmes na Palavra já liberada sobre suas vidas. Creiam!"'
   },
   {
     id: 'joel-deylane',
@@ -97,7 +97,7 @@ export const families = [
         identity: 'Ousada, criativa, dona de uma personalidade única.'
       }
     ],
-    message: '"Joel e Deylane, a casa de vocês nos lembra uma casa edificada sobre a rocha. Os desafios, medos e incertezas, nada disso é capaz de paralisá-los. Esta é uma casa consciente de que os processos vividos em obediência ao Senhor sempre resultam em bênçãos que vão se perpetuando e impactando outras pessoas."'
+    message: '"Joel e Deylane, a casa de vocês nos lembra uma casa edificada sobre a rocha. Os desafios, medos e incertezas, nada disso é capaz de paralisá-los. Esta é uma casa consciente de que os processos vividos em obediência ao Senhor sempre resultam em bênçãos que vão se perpetuando e impactando outras pessoas. Testemunhem!"'
   },
   {
     id: 'socorro',
@@ -111,7 +111,7 @@ export const families = [
         identity: 'Altruísta, compassiva, sempre disposta a servir.'
       }
     ],
-    message: '"Socorro, você é forte! Em tudo o que você viveu até aqui, Deus tem forjado o seu coração para que seja auxílio e suporte para a vida de outros. Seu coração ama servir, e Cristo é expresso por meio dessa movimentação. Persevere nessa Palavra e que toda expressão do Cristo que serve e que se doa seja expandida no seu ser, para afetar cada vez mais o corpo de Cristo."'
+    message: '"Socorro, você é forte! Em tudo o que você viveu até aqui, Deus tem forjado o seu coração para que seja auxílio e suporte para a vida de outros. Seu coração ama servir, e Cristo é expresso por meio dessa movimentação. Persevere nessa Palavra e que toda expressão do Cristo que serve e que se doa seja expandida no seu ser, para afetar cada vez mais o corpo de Cristo. Continue!"'
   },
   {
     id: 'kennedy-fatima',
@@ -131,7 +131,7 @@ export const families = [
         identity: 'Intuitiva, presença cativante e muito acolhedora.'
       }
     ],
-    message: '"Kennedy e Fátima, vocês são uma expressão materializada do amor de Deus. São uma prova viva de que o Senhor não se limita a nada quando quer alcançar o ser humano e dar a ele uma nova vida. Uma palavra de testemunho está sendo gerada em vocês. Perseverem na aliança com o Pai, na comunhão e no partir do Pão. Vocês serão conhecidos como aqueles a quem a Graça alcançou."'
+    message: '"Kennedy e Fátima, vocês são uma expressão materializada do amor de Deus. São uma prova viva de que o Senhor não se limita a nada quando quer alcançar o ser humano e dar a ele uma nova vida. Uma palavra de testemunho está sendo gerada em vocês. Continuem na aliança com o Pai, na comunhão e no partir do Pão. Vocês serão conhecidos como aqueles a quem a Graça alcançou. Perseverem!"'
   },
   {
     id: 'alexandre-iasmyn',
@@ -171,7 +171,7 @@ export const families = [
         identity: 'Elegante, pura, de caráter forte e dedicado.'
       }
     ],
-    message: '"Leonardo e Isabele, uma casa de corações rendidos ao Senhor e desejosos de agradar ao Pai. Vocês são filhos amados. Esse amor tem sido manifestado por meio dos cuidados e milagres que Ele tem proporcionado à casa de vocês. O Pai está direcionando-os a um novo tempo, um tempo de expansão. A casa, que cresceu recentemente com a chegada de um filho, vai expandir em todos os aspectos. Mantenham a expectativa naquilo que o Senhor vai gerar e apontar para essa nova estação."'
+    message: '"Leonardo e Isabele, uma casa de corações rendidos ao Senhor e desejosos de agradar ao Pai. Vocês são filhos amados. Esse amor tem sido manifestado por meio dos cuidados e milagres que Ele tem proporcionado à casa de vocês. O Pai está direcionando-os a um novo tempo, um tempo de expansão. A casa, que cresceu recentemente com a chegada de um filho, vai expandir em todos os aspectos. Mantenham a expectativa naquilo que o Senhor vai gerar e apontar para essa nova estação. Contemplem!"'
   },
   {
     id: 'ithalo-larissa',
@@ -225,7 +225,7 @@ export const families = [
         identity: 'Justa, elegante, possui uma postura admirável.'
       }
     ],
-    message: '"Diego e Aline, o bom Pai os conduz para um novo tempo. Uma estação que não invalida o que foi vivido e construído até aqui, nem anula tudo o que foi edificado, mas apenas os convida a viverem em plenitude a identidade que Deus já plantou em vocês. O Pai os vê como aqueles que influenciam; portanto, estejam vulneráveis ao Espírito, para que Ele possa os conduzir a viverem em plenitude toda a Palavra que está sobre a casa de vocês. Perseverem!"'
+    message: '"Diego e Aline, o bom Pai os conduz para um novo tempo. Uma estação que não invalida o que foi vivido e construído até aqui, nem anula tudo o que foi edificado, mas apenas os convida a viverem em plenitude a identidade que Deus já plantou em vocês. O Pai os vê como aqueles que influenciam; portanto, estejam vulneráveis ao Espírito, para que Ele possa os conduzir a viverem por completo toda a Palavra que está sobre a casa de vocês. Perseverem!"'
   },
   {
     id: 'fernando-kergilane',
@@ -245,7 +245,7 @@ export const families = [
         identity: 'Autêntica, adaptável, de identidade muito própria.'
       }
     ],
-    message: '"Fernando e Kergilane, o amor e a dedicação pela missão dEle é o que queima em seus corações. Vocês são destemidos e não têm vergonha de anunciar a mensagem que um dia os tocou. Esses dias serão de clareza sobre a vida de vocês. Assim como Paulo, serão dias em que vocês serão direcionados pela voz do Pai a anunciar essa mensagem a quem Ele quer e onde Ele quer. Dias de desenvolvimento do propósito. Estejam atentos e sujeitos à voz do Pai nesse tempo."'
+    message: '"Fernando e Kergilane, o amor e a dedicação pela missão dEle é o que queima em seus corações. Vocês são destemidos e não têm vergonha de anunciar a mensagem que um dia os tocou. Esses dias serão de clareza sobre a vida de vocês. Assim como Paulo, serão dias em que vocês serão direcionados pela voz do Pai a anunciar essa mensagem a quem Ele quer e onde Ele quer. Dias de desenvolvimento do propósito. Estejam atentos e sujeitos à voz do Pai nesse tempo. Escutem!"'
   },
   {
     id: 'levi-vitoria',
@@ -285,7 +285,7 @@ export const families = [
         identity: 'Graciosa, clássica, acessível e bondosa.'
       }
     ],
-    message: '"Gileade e Ana, vocês são fonte de graça e suporte para todos aqueles que se aproximam. O Senhor tem sido bom com vocês; Ele tem conduzido todas as coisas e tem provido tudo o que é necessário. Um testemunho de fé está sendo gerado no coração de vocês para encorajar outras pessoas. Que neste novo tempo vocês vivam plenamente toda a Palavra do Senhor para suas vidas. Creiam na voz Daquele que os resgatou."'
+    message: '"Gileade e Ana, vocês são fonte de graça e suporte para todos aqueles que se aproximam. O Senhor tem sido bom com vocês; Ele tem conduzido todas as coisas e tem provido tudo o que é necessário. Um testemunho de fé está sendo gerado no coração de vocês para encorajar outras pessoas. Que neste novo tempo vocês vivam plenamente toda a Palavra do Senhor para suas vidas. Creiam na voz Daquele que os resgatou. Confiem!"'
   },
   {
     id: 'jessica',
@@ -319,6 +319,6 @@ export const families = [
         identity: 'Vibrante, renovadora, alegre e cheia de esperança.'
       }
     ],
-    message: '"Victor e Nataly, olhem e vejam o quanto o Pai tem acrescentado à vida de vocês. A graça e o favor dEle os cercam, e o Seu amor tem gerado frutos nessa casa. Este é um tempo em que Ele está gerando algo maior, e Ele será visto por meio de todos os Seus milagres. Tenham fé e confiança na voz do Bom Pastor. Ele é bom o tempo todo."'
+    message: '"Victor e Nataly, olhem e vejam o quanto o Pai tem acrescentado à vida de vocês. A graça e o favor dEle os cercam, e o Seu amor tem gerado frutos nessa casa. Este é um tempo em que Ele está gerando algo maior, e Ele será visto por meio de todos os Seus milagres. Tenham fé e confiança na voz do Bom Pastor. Ele é bom o tempo todo. Contemplem!"'
   }
 ];
