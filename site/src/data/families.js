@@ -111,7 +111,7 @@ export const families = [
         identity: 'Altruísta, compassiva, sempre disposta a servir.'
       }
     ],
-    message: '"Socorro, você é forte! Em tudo o que você viveu até aqui, Deus tem forjado o seu coração para que seja auxílio e suporte para a vida de outros. Seu coração ama servir, e Cristo é expresso por meio dessa movimentação. Persevere nessa Palavra e que toda expressão do Cristo que serve e que se doa seja expandida no seu ser, para afetar cada vez mais o corpo de Cristo. Continue!"'
+    message: '"Socorro, você é forte! Em tudo o que você viveu até aqui, Deus tem forjado o seu coração para que seja auxílio e suporte para a vida de outros. Seu coração ama servir, e Cristo é expresso por meio dessa movimentação. Persevere nessa Palavra e que toda expressão do Cristo que serve e que se doa para o próximo seja expandida no seu interior, para afetar cada vez mais o corpo de Cristo. Continue!"'
   },
   {
     id: 'kennedy-fatima',
